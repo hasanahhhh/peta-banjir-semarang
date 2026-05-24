@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "name": "flood_risk_semarang_asli",
+  "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Semarang Utara", "risk_level": 3, "risk_text": "Sangat Tinggi", "kelurahan_terdampak": "Bandarharjo, Panggung Lor, Tanjungmas, Purwosari, Bulu Lor, Plambokan, Kuningan, Dadapsari, Panggul Kidul", "avg_elevation": 4, "rainfall_mm": 3250, "penyebab": "Banjir Rob & Genangan" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.380,-6.910],[110.410,-6.905],[110.430,-6.915],[110.435,-6.930],[110.420,-6.945],[110.395,-6.940],[110.375,-6.930],[110.370,-6.920],[110.380,-6.910]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Genuk", "risk_level": 3, "risk_text": "Sangat Tinggi", "kelurahan_terdampak": "Genuksari, Gebangsari, Trimulyo, Terboyo Kulon, Terboyo Wetan, Bangetayu Kulon, Bangetayu Wetan, Banjardowo, Kudu, Muktiharjo Lor, Karangobo, Sambungharjo", "avg_elevation": 5, "rainfall_mm": 3180, "penyebab": "Banjir Rob & Luapan Sungai" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.440,-6.920],[110.470,-6.915],[110.490,-6.930],[110.495,-6.950],[110.480,-6.965],[110.455,-6.960],[110.435,-6.945],[110.430,-6.930],[110.440,-6.920]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Gayamsari", "risk_level": 3, "risk_text": "Sangat Tinggi", "kelurahan_terdampak": "Gayamsari, Siwalan, Kaligawi, Sawahbesar, Tambakrejo, Sambirejo, Pandean Lamper", "avg_elevation": 6, "rainfall_mm": 3100, "penyebab": "Genangan Air Hujan" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.435,-6.945],[110.455,-6.940],[110.470,-6.950],[110.465,-6.965],[110.445,-6.970],[110.430,-6.960],[110.425,-6.950],[110.435,-6.945]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Tugu", "risk_level": 3, "risk_text": "Tinggi", "kelurahan_terdampak": "Mangkang Kulon, Mangkang Wetan, Mangunharjo, Tugurejo, Karanganyar, Randugarut", "avg_elevation": 8, "rainfall_mm": 3150, "penyebab": "Banjir Rob" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.310,-6.925],[110.340,-6.915],[110.360,-6.930],[110.355,-6.950],[110.330,-6.955],[110.310,-6.945],[110.300,-6.935],[110.310,-6.925]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Semarang Barat", "risk_level": 2, "risk_text": "Sedang", "kelurahan_terdampak": "Krobokan, Tawangmas, Ngemplak Simongan, Tambakrejo, Tawangsari, Panggung, Karangayu, Krapyak, Kalibanteng Kulon, Kalibanteng Kidul, Kembangarum, Manyaran, Bojongsalaman, Salamanmloyo", "avg_elevation": 15, "rainfall_mm": 2850, "penyebab": "Genangan & Luapan Kali" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.340,-6.960],[110.370,-6.955],[110.390,-6.965],[110.385,-6.985],[110.360,-6.990],[110.335,-6.980],[110.325,-6.970],[110.340,-6.960]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Semarang Tengah", "risk_level": 2, "risk_text": "Sedang", "kelurahan_terdampak": "Kauman, Sekayu, Gabahan, Pekunden, Miroto, Randusari, Jagalan, Brumbungan, Purwodinatan", "avg_elevation": 12, "rainfall_mm": 2780, "penyebab": "Genangan Air Hujan" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.395,-6.965],[110.415,-6.960],[110.425,-6.975],[110.420,-6.990],[110.400,-6.988],[110.385,-6.980],[110.390,-6.970],[110.395,-6.965]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Semarang Timur", "risk_level": 2, "risk_text": "Sedang", "kelurahan_terdampak": "Kemijen, Mlatibaru, Mlatiharjo, Rejomulyo, Kebonagung, Karangturi, Sarirejo, Rejosari", "avg_elevation": 14, "rainfall_mm": 2720, "penyebab": "Luapan Sungai" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.430,-6.965],[110.460,-6.958],[110.475,-6.970],[110.465,-6.990],[110.440,-6.995],[110.420,-6.985],[110.425,-6.972],[110.430,-6.965]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Pedurungan", "risk_level": 2, "risk_text": "Sedang", "kelurahan_terdampak": "Gemah, Tlogomulyo, Pedurungan Tengah, Muktiharjo Kidul, Tlogosari Kulon, Tlogosari Wetan, Pedurungan Lor, Pedurungan Kidul, Palebon, Kalicari, Plamongansari", "avg_elevation": 18, "rainfall_mm": 2800, "penyebab": "Genangan" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.445,-6.990],[110.475,-6.985],[110.495,-7.000],[110.488,-7.020],[110.460,-7.025],[110.440,-7.015],[110.435,-7.000],[110.445,-6.990]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Semarang Selatan", "risk_level": 2, "risk_text": "Sedang", "kelurahan_terdampak": "Pleburan, Barusari, Randusari, Wonodri, Peterongan, Lamper Tengah, Lamper Kidul, Lamper Lor", "avg_elevation": 45, "rainfall_mm": 2650, "penyebab": "Genangan" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.400,-7.000],[110.425,-6.995],[110.435,-7.010],[110.428,-7.025],[110.405,-7.030],[110.390,-7.020],[110.395,-7.008],[110.400,-7.000]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Gajahmungkur", "risk_level": 2, "risk_text": "Sedang", "kelurahan_terdampak": "Sampangan, Petompon, Gajahmungkur, Lempongsari, Bendan Duwur, Bendan Ngisor", "avg_elevation": 50, "rainfall_mm": 2600, "penyebab": "Genangan & Longsor" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.385,-7.000],[110.405,-6.998],[110.410,-7.015],[110.395,-7.025],[110.378,-7.018],[110.380,-7.008],[110.385,-7.000]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Candisari", "risk_level": 2, "risk_text": "Sedang", "kelurahan_terdampak": "Jomblang, Candi, Kaliwiru, Wonotingal, Karanganyar Gunung", "avg_elevation": 60, "rainfall_mm": 2580, "penyebab": "Genangan" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.415,-7.010],[110.435,-7.005],[110.440,-7.020],[110.428,-7.032],[110.410,-7.028],[110.408,-7.018],[110.415,-7.010]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Tembalang", "risk_level": 1, "risk_text": "Rendah", "kelurahan_terdampak": "Meteseh, Rowosari, Sambiroto, Kedungmundu, Tandang, Mangunharjo, Kramas, Bulusan", "avg_elevation": 150, "rainfall_mm": 2550, "penyebab": "Longsor (bukan banjir)" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.430,-7.030],[110.465,-7.020],[110.490,-7.040],[110.480,-7.065],[110.450,-7.070],[110.425,-7.055],[110.420,-7.040],[110.430,-7.030]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Banyumanik", "risk_level": 1, "risk_text": "Rendah", "kelurahan_terdampak": "Pudakpayung, Gedawang, Jabungan, Padangsari, Banyumanik, Srondol Wetan, Srondol Kulon, Sumurboto, Ngesrep, Tinjomoyo", "avg_elevation": 180, "rainfall_mm": 2500, "penyebab": "Longsor (bukan banjir)" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.390,-7.045],[110.425,-7.035],[110.440,-7.055],[110.430,-7.078],[110.400,-7.082],[110.380,-7.070],[110.382,-7.055],[110.390,-7.045]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Gunungpati", "risk_level": 1, "risk_text": "Rendah", "kelurahan_terdampak": "Sekaran, Patemon, Plalangan, Kandri, Nongkosawit, Pakintelan, Cepoko, Gunungpati, Sumurejo, Mangunsari, Kalisegoro, Sadeng", "avg_elevation": 200, "rainfall_mm": 2950, "penyebab": "Longsor (bukan banjir)" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.365,-7.070],[110.395,-7.060],[110.405,-7.085],[110.390,-7.105],[110.358,-7.100],[110.350,-7.085],[110.360,-7.075],[110.365,-7.070]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Mijen", "risk_level": 1, "risk_text": "Rendah", "kelurahan_terdampak": "Mijen, Bubakan, Karangmalang, Wonolopo, Jatibarang, Ngadirgo, Pesantren, Polaman, Purwosari, Cangkiran, Wonoplumbon, Kedungpane, Tambangan", "avg_elevation": 220, "rainfall_mm": 3050, "penyebab": "Longsor (bukan banjir)" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.310,-7.055],[110.345,-7.045],[110.355,-7.068],[110.340,-7.095],[110.305,-7.092],[110.295,-7.075],[110.305,-7.062],[110.310,-7.055]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kecamatan": "Ngaliyan", "risk_level": 2, "risk_text": "Sedang", "kelurahan_terdampak": "Tambakaji, Bambankerep, Ngaliyan, Wonosari, Bringin, Purwoyoso, Jrakah, Gondoriyo, Kalipancur", "avg_elevation": 55, "rainfall_mm": 2950, "penyebab": "Genangan" },
+      "geometry": { "type": "Polygon", "coordinates": [[[110.330,-6.985],[110.358,-6.978],[110.368,-6.995],[110.355,-7.012],[110.330,-7.008],[110.318,-6.998],[110.325,-6.988],[110.330,-6.985]]] }
+    }
+  ]
+}
